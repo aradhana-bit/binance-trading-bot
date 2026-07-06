@@ -1,0 +1,4 @@
+python-binance==1.0.29
+python-dotenv==1.1.1
+rich==14.1.0
+requests==2.32.5
