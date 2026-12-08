@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="binance-trading-bot — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Binance Futures Testnet Trading Bot
 
 **A modular Python CLI for validating and placing MARKET and LIMIT orders on the Binance Futures Testnet.**
