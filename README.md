@@ -4,7 +4,7 @@
 
 **A modular Python CLI for validating and placing MARKET and LIMIT orders on the Binance Futures Testnet.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/TRADING%20BOT-F0B90B?style=for-the-badge" alt="binance-trading-bot theme" />
 
 [Repository](https://github.com/aradhana-bit/binance-trading-bot) · [GitHub Profile](https://github.com/aradhana-bit)
 
