@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/TRADING%20BOT-F0B90B?style=for-the-badge" alt="binance-trading-bot theme" />
 
-[Repository](https://github.com/aradhana-bit/binance-trading-bot) · [GitHub Profile](https://github.com/aradhana-bit)
+**[Live project showcase (not a live trading bot)](https://binance-bot-showcase.onrender.com)** · [Repository](https://github.com/aradhana-bit/binance-trading-bot) · [GitHub Profile](https://github.com/aradhana-bit)
 
 </div>
 
