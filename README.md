@@ -1,15 +1,14 @@
-<h1 align="center">Binance Futures Testnet Trading Bot</h1>
+<div align="center">
 
-<p align="center">
-  A Python-based command-line application for placing and managing MARKET and LIMIT orders on the Binance Futures Testnet.
-</p>
+# Binance Futures Testnet Trading Bot
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Binance-Futures%20Testnet-F0B90B?style=for-the-badge&logo=binance&logoColor=black" alt="Binance Futures Testnet">
-  <img src="https://img.shields.io/badge/Interface-CLI-333333?style=for-the-badge" alt="CLI">
-  <img src="https://img.shields.io/badge/Status-Development-blue?style=for-the-badge" alt="Development">
-</p>
+**A modular Python CLI for validating and placing MARKET and LIMIT orders on the Binance Futures Testnet.**
+
+<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+
+[Repository](https://github.com/aradhana-bit/binance-trading-bot) · [GitHub Profile](https://github.com/aradhana-bit)
+
+</div>
 
 ---
 
